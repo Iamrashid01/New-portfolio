@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Technical Expertise - Rashid Tech | Azure & Hybrid Cloud Specialist</title>
+    <meta name="description" content="Comprehensive technical skills showcase - Azure ecosystem mastery, VMware integration expertise, hybrid cloud architecture, and infrastructure modernization with proven certifications and real-world applications." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Sticky Navigation Header -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-border shadow-sm">
+        <nav class="container-custom section-padding py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-primary">RabbaniTech</h1>
+                        <p class="text-xs text-text-secondary">Cloud Infrastructure Expert</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-2">
+                    <a href="homepage.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="technical_expertise.html" class="nav-link-active">Expertise</a>
+                    <a href="portfolio.html" class="nav-link">Portfolio</a>
+                    <a href="certifications.html" class="nav-link">Certifications</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2 rounded-lg hover:bg-surface transition-colors" id="mobile-menu-btn">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div class="md:hidden mt-4 pb-4 border-t border-border hidden" id="mobile-menu">
+                <div class="flex flex-col space-y-3 pt-4">
+                    <a href="homepage.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="technical_expertise.html" class="nav-link-active">Expertise</a>
+                    <a href="portfolio.html" class="nav-link">Portfolio</a>
+                    <a href="certifications.html" class="nav-link">Certifications</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient section-padding">
+        <div class="container-custom">
+            <div class="text-center max-w-4xl mx-auto space-y-6">
+                <div class="inline-flex items-center px-4 py-2 bg-primary-100 text-primary-800 rounded-full text-sm font-medium mb-4">
+                    <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                    </svg>
+                    11+ Active Certifications
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+                    <span class="text-gradient">Technical Expertise</span><br />
+                    <span class="text-primary">Center</span>
+                </h1>
+                <p class="text-xl text-text-secondary leading-relaxed">
+                    Comprehensive skills showcase with proficiency levels, certification proofs, and real-world application examples across Azure ecosystem, hybrid cloud architecture, and infrastructure modernization.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Filter & Search -->
+    <section class="section-padding bg-white">
+        <div class="container-custom">
+            <div class="flex flex-col md:flex-row gap-6 items-center justify-between mb-12">
+                <!-- Search Bar -->
+                <div class="relative flex-1 max-w-md">
+                    <svg class="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                    </svg>
+                    <input type="text" placeholder="Search technical skills..." class="input-field pl-10" id="skill-search" />
+                </div>
+
+                <!-- Filter Buttons -->
+                <div class="flex flex-wrap gap-3">
+                    <button class="filter-btn active" data-filter="all">All Skills</button>
+                    <button class="filter-btn" data-filter="azure">Azure</button>
+                    <button class="filter-btn" data-filter="vmware">VMware</button>
+                    <button class="filter-btn" data-filter="hybrid">Hybrid Cloud</button>
+                    <button class="filter-btn" data-filter="automation">Automation</button>
+                </div>
+
+                <!-- Reset Button -->
+                <button class="btn-outline text-sm px-4 py-2" id="reset-filters">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                    </svg>
+                    Reset
+                </button>
+            </div>
+
+<!-- Interactive Skill Radar Chart -->
+<div class="card mb-12">
+    <div class="text-center mb-8">
+        <h2 class="text-2xl font-bold mb-2">Technical Proficiency Overview</h2>
+        <p class="text-text-secondary">Interactive skill radar showing expertise levels across core competencies</p>
+    </div>
+    
+    <div class="flex flex-col lg:flex-row items-center gap-8">
+        <!-- Radar Chart Placeholder -->
+        <div class="flex-1 relative">
+            <div class="w-80 h-80 mx-auto relative">
+                <!-- SVG Radar Chart -->
+                <svg viewBox="0 0 300 300" class="w-full h-full">
+                    <!-- Grid Lines -->
+                    <g stroke="#E2E8F0" stroke-width="1" fill="none">
+                        <circle cx="150" cy="150" r="120" opacity="0.3"/>
+                        <circle cx="150" cy="150" r="90" opacity="0.3"/>
+                        <circle cx="150" cy="150" r="60" opacity="0.3"/>
+                        <circle cx="150" cy="150" r="30" opacity="0.3"/>
+                        
+                        <!-- Axis Lines -->
+                        <line x1="150" y1="30" x2="150" y2="270"/>
+                        <line x1="30" y1="150" x2="270" y2="150"/>
+                        <line x1="67" y1="67" x2="233" y2="233"/>
+                        <line x1="233" y1="67" x2="67" y2="233"/>
+                    </g>
+                    
+                    <!-- Skill Areas -->
+                    <polygon points="150,45 195,90 180,180 120,180 105,90" fill="rgba(30, 58, 138, 0.2)" stroke="#1E3A8A" stroke-width="2" class="skill-polygon"/>
+                    
+                    <!-- Skill Points -->
+                    <circle cx="150" cy="45" r="4" fill="#1E3A8A" class="skill-point" data-skill="Azure Ecosystem"/>
+                    <circle cx="195" cy="90" r="4" fill="#1E3A8A" class="skill-point" data-skill="VMware"/>
+                    <circle cx="180" cy="180" r="4" fill="#1E3A8A" class="skill-point" data-skill="Hybrid Architecture"/>
+                    <circle cx="120" cy="180" r="4" fill="#1E3A8A" class="skill-point" data-skill="Infrastructure Automation"/>
+                    <circle cx="105" cy="90" r="4" fill="#1E3A8A" class="skill-point" data-skill="Awards & Recognition"/>
+                </svg>
+                
+                <!-- Skill Labels -->
+                <div class="absolute top-2 left-1/2 transform -translate-x-1/2 text-sm font-medium text-primary">Azure Ecosystem</div>
+                <div class="absolute top-16 right-8 text-sm font-medium text-primary">VMware</div>
+                <div class="absolute bottom-8 right-16 text-sm font-medium text-primary">Hybrid Architecture</div>
+                <div class="absolute bottom-8 left-16 text-sm font-medium text-primary">Infrastructure Automation</div>
+                <div class="absolute top-16 left-8 text-sm font-medium text-primary">Awards & Recognition</div>
+            </div>
+        </div>
+
+        <!-- Skill Legend -->
+        <div class="flex-1 space-y-4">
+            <div class="skill-legend-item" data-skill="azure">
+                <div class="flex items-center justify-between mb-2">
+                    <span class="font-semibold text-primary">Azure Ecosystem</span>
+                    <span class="text-sm text-success font-bold">95%</span>
+                </div>
+                <div class="skill-meter">
+                    <div class="skill-progress" style="width: 95%"></div>
+                </div>
+                <p class="text-sm text-text-secondary mt-1">Azure Arc, Resource Manager, Active Directory, DevOps</p>
+            </div>
+
+            <div class="skill-legend-item" data-skill="vmware">
+                <div class="flex items-center justify-between mb-2">
+                    <span class="font-semibold text-primary">VMware</span>
+                    <span class="text-sm text-success font-bold">90%</span>
+                </div>
+                <div class="skill-meter">
+                    <div class="skill-progress" style="width: 90%"></div>
+                </div>
+                <p class="text-sm text-text-secondary mt-1">vSphere, vCenter, ESX, NSX, Cloud Foundation</p>
+            </div>
+
+            <div class="skill-legend-item" data-skill="hybrid">
+                <div class="flex items-center justify-between mb-2">
+                    <span class="font-semibold text-primary">Hybrid Architecture</span>
+                    <span class="text-sm text-success font-bold">92%</span>
+                </div>
+                <div class="skill-meter">
+                    <div class="skill-progress" style="width: 92%"></div>
+                </div>
+                <p class="text-sm text-text-secondary mt-1">Multi-cloud connectivity, Data synchronization, Workload migration</p>
+            </div>
+
+            <div class="skill-legend-item" data-skill="automation">
+                <div class="flex items-center justify-between mb-2">
+                    <span class="font-semibold text-primary">Infrastructure Automation</span>
+                    <span class="text-sm text-success font-bold">88%</span>
+                </div>
+                <div class="skill-meter">
+                    <div class="skill-progress" style="width: 88%"></div>
+                </div>
+                <p class="text-sm text-text-secondary mt-1">PowerShell, ARM Templates, Terraform</p>
+            </div>
+
+            <div class="skill-legend-item" data-skill="awards">
+                <div class="flex items-center justify-between mb-2">
+                    <span class="font-semibold text-primary">Awards & Recognition</span>
+                    <span class="text-sm text-accent font-bold">2 Awards</span>
+                </div>
+                <div class="flex space-x-2 mt-2">
+                    <span class="px-2 py-1 bg-accent-100 text-accent-800 rounded-full text-xs font-medium">Extra Miler 2024</span>
+                    <span class="px-2 py-1 bg-success-100 text-success-800 rounded-full text-xs font-medium">Euope Excellence 2025</span>
+                </div>
+                <p class="text-sm text-text-secondary mt-2">Recognition for outstanding infrastructure modernization and operational excellence</p>
+            </div>
+        </div>
+    </div>
+</div>
+        </div>
+    </section>
+
+<!-- Core Competencies Grid -->
+<section class="section-padding bg-surface">
+    <div class="container-custom">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Core Technical Competencies</h2>
+            <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                Detailed breakdown of technical skills with proficiency levels, certifications, and real-world applications
+            </p>
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="skills-grid">
+            <!-- Azure Ecosystem -->
+            <div class="skill-card" data-category="azure">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center">
+                        <img src="../public/images/Azure.png" alt="Microsoft Azure" class="w-8 h-8 rounded object-cover" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <span class="certification-badge">Certified</span>
+                        <div class="w-3 h-3 bg-success rounded-full animate-pulse"></div>
+                    </div>
+                </div>
+                
+                <h3 class="text-xl font-bold mb-2">Microsoft Azure</h3>
+                <p class="text-text-secondary text-sm mb-4">
+                    Comprehensive Azure ecosystem expertise including compute, storage, networking, and advanced services.
+                </p>
+                
+                <div class="skill-meter mb-3">
+                    <div class="skill-progress" style="width: 95%"></div>
+                </div>
+                <div class="flex justify-between text-sm mb-4">
+                    <span class="text-text-secondary">Expert Level</span>
+                    <span class="font-bold text-success">95%</span>
+                </div>
+
+                <!-- Sub-skills -->
+                <div class="space-y-2 mb-4">
+                    <div class="flex justify-between text-sm">
+                        <span>Azure Resource Manager</span>
+                        <span class="text-success">Advanced</span>
+                    </div>
+                    <div class="flex justify-between text-sm">
+                        <span>Azure Active Directory</span>
+                        <span class="text-success">Advanced</span>
+                    </div>
+                    <div class="flex justify-between text-sm">
+                        <span>Azure DevOps</span>
+                        <span class="text-primary">Learning</span>
+                    </div>
+                    <div class="flex justify-between text-sm">
+                        <span>Azure Arc</span>
+                        <span class="text-success">Expert</span>
+                    </div>
+                </div>
+
+                <!-- Real-world Application -->
+                <div class="bg-primary-50 p-3 rounded-lg mb-4">
+                    <h4 class="font-semibold text-sm text-primary mb-1">Real-world Impact</h4>
+                    <p class="text-xs text-text-secondary">
+                        Supporting 1000+ Servers, Patching and Compliance.
+                    </p>
+                </div>
+
+                <!-- Certifications -->
+                <div class="flex items-center justify-between">
+                    <div class="flex space-x-1">
+                        <span class="tech-badge">AZ-900</span>
+                        <span class="tech-badge">AZ-104</span>
+                    </div>
+                    <a href="certifications.html" class="text-primary text-sm font-medium hover:text-primary-700 transition-colors">
+                        View Certs →
+                    </a>
+                </div>
+            </div>
+
+            <!-- VMware -->
+            <div class="skill-card" data-category="vmware">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="w-12 h-12 bg-accent-100 rounded-lg flex items-center justify-center">
+                        <img src="../public/images/vmware.png" alt="VMware" class="w-8 h-8 rounded object-cover" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <span class="certification-badge">Vmware L2</span>
+                        <div class="w-3 h-3 bg-success rounded-full animate-pulse"></div>
+                    </div>
+                </div>
+                
+                <h3 class="text-xl font-bold mb-2">VMware</h3>
+                <p class="text-text-secondary text-sm mb-4">
+                    Advanced virtualization infrastructure management and hybrid cloud integration solutions.
+                </p>
+                
+                <div class="skill-meter mb-3">
+                    <div class="skill-progress" style="width: 90%"></div>
+                </div>
+                <div class="flex justify-between text-sm mb-4">
+                    <span class="text-text-secondary">Advanced Level</span>
+                    <span class="font-bold text-success">90%</span>
+                </div>
+
+                <!-- Sub-skills -->
+                <div class="space-y-2 mb-4">
+                    <div class="flex justify-between text-sm">
+                        <span>vSphere</span>
+                        <span class="text-success">Expert</span>
+                    </div>
+                    <div class="flex justify-between text-sm">
+                        <span>ESX Hypervisor</span>
+                        <span class="text-success">Expert</span>
+                    </div>
+                    <div class="flex justify-between text-sm">
+                        <span>vCenter Server</span>
+                        <span class="text-success">Expert</span>
+                    </div>
+                </div>
+
+                <!-- Real-world Application -->
+                <div class="bg-accent-50 p-3 rounded-lg mb-4">
+                    <h4 class="font-semibold text-sm text-accent-700 mb-1">Real-world Impact</h4>
+                    <p class="text-xs text-text-secondary">
+                        Optimized VMware infrastructure for 200+ VMs, improving performance by 40% and reducing downtime by 60%.
+                    </p>
+                </div>
+
+                <!-- Awards Section -->
+                <div class="bg-gradient-to-r from-accent-50 to-success-50 p-3 rounded-lg mb-4">
+                    <h4 class="font-semibold text-sm text-accent-700 mb-2">Awards & Recognition</h4>
+                    <div class="space-y-1">
+                        <div class="flex items-center text-xs">
+                            <svg class="w-3 h-3 text-accent mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                            </svg>
+                            <span>Excellence Award 2025 - Wipro Technologies</span>
+                        </div>
+                        <div class="flex items-center text-xs">
+                            <svg class="w-3 h-3 text-success mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                            </svg>
+                            <span>Top Performer 2024 - 99.9% Uptime Achievement</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="flex items-center justify-between">
+                    <div class="flex space-x-1">
+                        <span class="tech-badge">L2</span>
+                    </div>
+                    <a href="certifications.html" class="text-primary text-sm font-medium hover:text-primary-700 transition-colors">
+                        View Certs →
+                    </a>
+                </div>
+            </div>
+
+            
+
+            <!-- Infrastructure Automation -->
+            <div class="skill-card" data-category="automation">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="w-12 h-12 bg-success-100 rounded-lg flex items-center justify-center">
+                        <svg class="w-8 h-8 text-success-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <span class="certification-badge">DevOps</span>
+                        <div class="w-3 h-3 bg-success rounded-full animate-pulse"></div>
+                    </div>
+                </div>
+                
+                <h3 class="text-xl font-bold mb-2">Infrastructure Automation</h3>
+                <p class="text-text-secondary text-sm mb-4">
+                    DevOps practices, CI/CD pipelines, and infrastructure as code implementation for scalable operations.
+                </p>
+                
+                <div class="skill-meter mb-3">
+                    <div class="skill-progress" style="width: 88%"></div>
+                </div>
+                <div class="flex justify-between text-sm mb-4">
+                    <span class="text-text-secondary">Advanced Level</span>
+                    <span class="font-bold text-success">88%</span>
+                </div>
+
+                <!-- Sub-skills -->
+                <div class="space-y-2 mb-4">
+                    <div class="flex justify-between text-sm">
+                        <span>PowerShell DSC</span>
+                        <span class="text-success">Expert</span>
+                    </div>
+                    <div class="flex justify-between text-sm">
+                        <span>ARM Templates</span>
+                        <span class="text-success">Expert</span>
+                    </div>
+                    <div class="flex justify-between text-sm">
+                        <span>Terraform</span>
+                        <span class="text-primary">Advanced</span>
+                    </div>
+                    <div class="flex justify-between text-sm">
+                        <span>Ansible</span>
+                        <span class="text-primary">Advanced</span>
+                    </div>
+                </div>
+
+                <!-- Real-world Application -->
+                <div class="bg-success-50 p-3 rounded-lg mb-4">
+                    <h4 class="font-semibold text-sm text-success-700 mb-1">Real-world Impact</h4>
+                    <p class="text-xs text-text-secondary">
+                        Automated deployment processes reducing manual effort by 80% and deployment time from hours to minutes.
+                    </p>
+                </div>
+
+                <!-- Certifications -->
+                <div class="flex items-center justify-between">
+                    <div class="flex space-x-1">
+                        <span class="tech-badge">DevOps</span>
+                        <span class="tech-badge">IaC</span>
+                    </div>
+                    <a href="portfolio.html" class="text-primary text-sm font-medium hover:text-primary-700 transition-colors">
+                        View Projects →
+                    </a>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Certification Command Center -->
+<section class="section-padding bg-white">
+    <div class="container-custom">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Certification Command Center</h2>
+            <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                Digital badge display with verification links and learning progression timeline
+            </p>
+        </div>
+
+        <!-- Certification Timeline -->
+        <div class="card mb-8">
+            <div class="flex items-center justify-between mb-6">
+                <h3 class="text-xl font-bold">Certification Timeline & Progression</h3>
+                <div class="flex items-center space-x-2">
+                    <span class="text-sm text-text-secondary">Last Updated:</span>
+                    <span class="text-sm font-medium text-primary">Oct 2025</span>
+                </div>
+            </div>
+
+            <div class="relative">
+                <!-- Timeline Line -->                
+                <div class="space-y-8">
+                    <!-- VMware Certification -->
+                    <div class="timeline-item">
+                        <div class="flex flex-col md:flex-row md:items-center gap-4">
+                            <div class="flex-1">
+                                <div class="flex items-center space-x-3 mb-2">
+                                    <img src="../public/images/Certified.png" alt="VMware vSphere" class="w-12 h-12 rounded-lg object-cover" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                                    <div>
+                                        <h4 class="font-bold text-primary">Azure Fundamentals and Windows and Vmware L2</h4>
+                                        <p class="text-sm text-text-secondary">Certified</p>
+                                    </div>
+                                </div>
+                                <p class="text-sm text-text-secondary mb-2">
+                                    Professional-level certification validating skills in installing, configuring, and managing VMware vSphere and Azureenvironments.
+                                </p>
+                                <div class="flex items-center space-x-4 text-xs text-text-secondary">
+                                    <span>Earned: Sep 2022-2023</span>
+                                    <span class="text-success font-medium">Active</span>
+                                </div>
+                            </div>
+                            <div class="flex flex-col space-y-2">
+                            <a href="../pages/certifications.html" class="btn-accent text-sm px-4 py-2 inline-flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="none" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10" stroke="white" stroke-width="2" />
+                                <path d="M9 12l2 2 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                            Verify Badge
+                            </a>
+                            <div class="text-center">
+                                <span class="text-xs text-success font-bold">Passed</span>
+                            </div>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                <!-- Renewal Done -->
+                <div class="timeline-item">
+                <div class="flex flex-col md:flex-row md:items-center gap-4">
+                    <div class="flex-1">
+                    <div class="flex items-center space-x-3 mb-2">
+                        <img src="../public/images/Azure.png" alt="Azure Admin Renewal" class="w-12 h-12 rounded-lg object-cover" onerror="this.src='https://images.unsplash.com/photo-1584824486509-112e4181ff6b?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;" />
+                        <div>
+                        <h4 class="font-bold text-primary">Azure Administrator Associate (AZ-104), Arc Applied Skills</h4>
+                        <p class="text-sm text-text-secondary">Certified</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-text-secondary mb-2">
+                        AZ-104 certification renewed to maintain current Azure Administrator credentials and stay updated with latest features.
+                    </p>
+                    <div class="flex items-center space-x-4 text-xs text-text-secondary">
+                        <span>Earned: 2024</span>
+                        <span class="text-success font-medium">Active</span>
+                    </div>
+                    </div>
+                    <div class="flex flex-col space-y-2">
+                    <a href="../pages/certifications.html" class="btn-accent text-sm px-4 py-2 inline-flex items-center">
+                    <svg class="w-4 h-4 mr-2" fill="none" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="10" stroke="white" stroke-width="2" />
+                    <path d="M9 12l2 2 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                        Verify Badge
+                    </a>
+                    <div class="text-center">
+                        <span class="text-xs text-success font-bold">Renewed</span>
+                    </div>
+                    </div>
+                </div>
+                </div>
+
+                    <!-- Awards Recognition -->
+                    <div class="timeline-item">
+                        <div class="flex flex-col md:flex-row md:items-center gap-4">
+                            <div class="flex-1">
+                                <div class="flex items-center space-x-3 mb-2">
+                                    <div class="w-12 h-12 bg-success-100 rounded-lg flex items-center justify-center">
+                                        <svg class="w-6 h-6 text-success-600" fill="currentColor" viewBox="0 0 20 20">
+                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-primary">Top Performer 2024 & Excellence Award 2025</h4>
+                                        <p class="text-sm text-text-secondary">Wipro Technologies Recognition</p>
+                                    </div>
+                                </div>
+                                <p class="text-sm text-text-secondary mb-2">
+                                    Recognition for outstanding infrastructure modernization project delivery and achieving 99.9% uptime across all managed environments.
+                                </p>
+                                <div class="flex items-center space-x-4 text-xs text-text-secondary">
+                                    <span>Excellence Award: 2025</span>
+                                    <span>Top Performer: 2024</span>
+                                    <span class="text-success font-medium">Active Recognition</span>
+                                </div>
+                            </div>
+                            <div class="flex flex-col space-y-2">
+                                <div class="flex space-x-2">
+                                    <span class="px-3 py-1 bg-accent-100 text-accent-800 rounded-full text-xs font-medium">Excellence 2025</span>
+                                </div>
+                                <div class="flex space-x-2">
+                                    <span class="px-3 py-1 bg-success-100 text-success-800 rounded-full text-xs font-medium">Top Performer 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Certification Stats -->
+        <div class="grid md:grid-cols-4 gap-6">
+            <div class="stats-card">
+                <div class="text-3xl font-bold text-primary mb-2">11+</div>
+                <div class="text-sm text-text-secondary">Active Certifications</div>
+            </div>
+            <div class="stats-card">
+                <div class="text-3xl font-bold text-success mb-2">100%</div>
+                <div class="text-sm text-text-secondary">Renewal Rate</div>
+            </div>
+            <div class="stats-card">
+                <div class="text-3xl font-bold text-accent mb-2">2</div>
+                <div class="text-sm text-text-secondary">Awards Won</div>
+            </div>
+            <div class="stats-card">
+                <div class="text-3xl font-bold text-secondary mb-2">2025</div>
+                <div class="text-sm text-text-secondary">Latest Achievement</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    
+    <!-- Call to Action -->
+    <section class="section-padding bg-gradient-to-br from-primary to-secondary text-white">
+        <div class="container-custom text-center">
+            <div class="max-w-3xl mx-auto space-y-6">
+                <h2 class="text-3xl md:text-4xl font-bold">Ready to Leverage These Skills?</h2>
+                <p class="text-xl opacity-90">
+                    Let's discuss how my technical expertise can help modernize your infrastructure and achieve your cloud transformation goals.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="contact.html" class="bg-white text-primary px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors inline-flex items-center justify-center">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                        </svg>
+                        Discuss Your Project
+                    </a>
+                    <a href="portfolio.html" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-primary transition-colors inline-flex items-center justify-center">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+                        </svg>
+                        View Implementation Examples
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white section-padding">
+        <div class="container-custom">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Brand -->
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold">RabbaniTech</h3>
+                            <p class="text-sm text-gray-400">Cloud Infrastructure Expert</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm">
+                        Bridging traditional infrastructure with cloud-first futures through proven hybrid cloud expertise.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <div class="space-y-2">
+                        <a href="about.html" class="text-gray-400 hover:text-white transition-colors block">About</a>
+                        <a href="technical_expertise.html" class="text-gray-400 hover:text-white transition-colors block">Expertise</a>
+                        <a href="portfolio.html" class="text-gray-400 hover:text-white transition-colors block">Portfolio</a>
+                        <a href="certifications.html" class="text-gray-400 hover:text-white transition-colors block">Certifications</a>
+                    </div>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="font-semibold mb-4">Technical Skills</h4>
+                    <div class="space-y-2">
+                        <p class="text-gray-400 text-sm">Azure Ecosystem</p>
+                        <p class="text-gray-400 text-sm">VMware Integration</p>
+                        <p class="text-gray-400 text-sm">Hybrid Architecture</p>
+                        <p class="text-gray-400 text-sm">Infrastructure Automation</p>
+                    </div>
+                </div>
+
+                <!-- Connect -->
+                <div>
+                    <h4 class="font-semibold mb-4">Connect</h4>
+                    <div class="space-y-3">
+                        <a href="contact.html" class="text-gray-400 hover:text-white transition-colors flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            Get in Touch
+                        </a>
+                        <a href="https://www.linkedin.com/in/rashid-ali-rabbani-73893b1b7/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors flex items-center">
+                        <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                        LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-400 text-sm">
+                    © 2025 RabbaniTech Portfolio. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="fixed bottom-6 right-6 space-y-3 z-40">
+        <a href="contact.html" class="w-14 h-14 bg-primary text-white rounded-full flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-110 transition-all duration-300 animate-pulse-glow">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+            </svg>
+        </a>
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="w-12 h-12 bg-white text-primary rounded-full flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-110 transition-all duration-300 border border-primary">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+            </svg>
+        </button>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Filter functionality
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const skillCards = document.querySelectorAll('.skill-card');
+        const searchInput = document.getElementById('skill-search');
+        const resetButton = document.getElementById('reset-filters');
+
+        // Add filter button styles
+        const style = document.createElement('style');
+        style.textContent = `
+            .filter-btn {
+                @apply px-4 py-2 rounded-lg border border-border text-text-secondary font-medium transition-all duration-300 hover:bg-surface;
+            }
+            .filter-btn.active {
+                @apply bg-primary text-white border-primary;
+            }
+            .skill-card {
+                @apply card transition-all duration-300;
+            }
+            .skill-card.hidden {
+                @apply opacity-0 scale-95 pointer-events-none;
+            }
+        `;
+        document.head.appendChild(style);
+
+        // Filter by category
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const filter = this.dataset.filter;
+                
+                // Update active button
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+                
+                // Filter cards
+                skillCards.forEach(card => {
+                    if (filter === 'all' || card.dataset.category === filter) {
+                        card.classList.remove('hidden');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // Search functionality
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            
+            skillCards.forEach(card => {
+                const cardText = card.textContent.toLowerCase();
+                if (cardText.includes(searchTerm)) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        });
+
+        // Reset filters
+        resetButton.addEventListener('click', function() {
+            // Reset active filter
+            filterButtons.forEach(btn => btn.classList.remove('active'));
+            filterButtons[0].classList.add('active');
+            
+            // Clear search
+            searchInput.value = '';
+            
+            // Show all cards
+            skillCards.forEach(card => {
+                card.classList.remove('hidden');
+            });
+        });
+
+        // Skill radar chart interactions
+        const skillPoints = document.querySelectorAll('.skill-point');
+        const skillLegendItems = document.querySelectorAll('.skill-legend-item');
+
+        skillPoints.forEach((point, index) => {
+            point.addEventListener('mouseenter', function() {
+                const skillName = this.dataset.skill;
+                // Highlight corresponding legend item
+                skillLegendItems.forEach(item => {
+                    if (item.dataset.skill && item.dataset.skill === skillName.toLowerCase().split(' ')[0]) {
+                        item.style.backgroundColor = 'rgba(30, 58, 138, 0.1)';
+                    }
+                });
+            });
+
+            point.addEventListener('mouseleave', function() {
+                skillLegendItems.forEach(item => {
+                    item.style.backgroundColor = '';
+                });
+            });
+        });
+
+        // Animate skill progress bars on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const progressBars = entry.target.querySelectorAll('.skill-progress');
+                    progressBars.forEach(bar => {
+                        const width = bar.style.width;
+                        bar.style.width = '0%';
+                        setTimeout(() => {
+                            bar.style.width = width;
+                        }, 200);
+                    });
+                }
+            });
+        }, observerOptions);
+
+        // Observe skill cards
+        skillCards.forEach(card => {
+            observer.observe(card);
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
